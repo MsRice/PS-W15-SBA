@@ -3,6 +3,7 @@
 - [Overview](#overview)
   - [Scenario](#scenario)
 - [Built with](#built-with)
+- [How to Run](#how-to-run)
 - [Author](#author)
 
 
